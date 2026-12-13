@@ -207,13 +207,13 @@ const formatNum = n => Number(n).toLocaleString("en-IN");
 
 function generateIgLikes() {
   const chartData = [
-    { qty: 1000, price: 59, tag: "STARTER" }, { qty: 2000, price: 99 }, { qty: 3000, price: 139 }, { qty: 4000, price: 169 },
-    { qty: 5000, price: 199, tag: "POPULAR" }, { qty: 6000, price: 229 }, { qty: 7000, price: 259 }, { qty: 8000, price: 289 },
-    { qty: 9000, price: 319 }, { qty: 10000, price: 349, tag: "BEST VALUE" }, { qty: 20000, price: 649 }, { qty: 30000, price: 899 },
-    { qty: 40000, price: 1149 }, { qty: 50000, price: 1399, tag: "BOOSTER" }, { qty: 60000, price: 1649 }, { qty: 70000, price: 1899 },
-    { qty: 80000, price: 2149 }, { qty: 90000, price: 2399 }, { qty: 100000, price: 2599, tag: "VIRAL PACK" }, { qty: 200000, price: 4999 },
-    { qty: 300000, price: 7199 }, { qty: 400000, price: 9199 }, { qty: 500000, price: 10999, tag: "MEGA PACK" }, { qty: 600000, price: 12799 },
-    { qty: 700000, price: 14499 }, { qty: 800000, price: 16199 }, { qty: 900000, price: 17799 }, { qty: 1000000, price: 19999, tag: "SUPER VIP" }
+    { qty: 1000, price: 99, tag: "STARTER" }, { qty: 2000, price: 139 }, { qty: 3000, price: 169 }, { qty: 4000, price: 199 },
+    { qty: 5000, price: 229, tag: "POPULAR" }, { qty: 6000, price: 259 }, { qty: 7000, price: 289 }, { qty: 8000, price: 319 },
+    { qty: 9000, price: 349 }, { qty: 10000, price: 649, tag: "BEST VALUE" }, { qty: 20000, price: 899 }, { qty: 30000, price: 1149 },
+    { qty: 40000, price: 1399 }, { qty: 50000, price: 1649, tag: "BOOSTER" }, { qty: 60000, price: 1899 }, { qty: 70000, price: 2149 },
+    { qty: 80000, price: 2399 }, { qty: 90000, price: 2599 }, { qty: 100000, price: 4999, tag: "VIRAL PACK" }, { qty: 200000, price: 7199 },
+    { qty: 300000, price: 9199 }, { qty: 400000, price: 10999 }, { qty: 500000, price: 12799, tag: "MEGA PACK" }, { qty: 600000, price: 14499 },
+    { qty: 700000, price: 16199 }, { qty: 800000, price: 17799 }, { qty: 900000, price: 19999 }, { qty: 1000000, price: 21999, tag: "SUPER VIP" }
   ];
   const BASE_RATE = 0.059;
   return chartData.map(item => {
